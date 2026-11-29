@@ -1,0 +1,19 @@
+// 原生重写版工程：单模块 app，纯 Java + XML 布局，不依赖任何 Python / WebView / 本地 HTTP 服务。
+pluginManagement {
+    repositories {
+        google()
+        mavenCentral()
+        gradlePluginPortal()
+    }
+}
+
+dependencyResolutionManagement {
+    repositoriesMode.set(RepositoriesMode.FAIL_ON_PROJECT_REPOS)
+    repositories {
+        google()
+        mavenCentral()
+    }
+}
+
+rootProject.name = "DeepSeekNativeAssistant"
+include ':app'
